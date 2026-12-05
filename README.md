@@ -8,7 +8,6 @@
     [~]-$ <b><i>whoami</i></b>
   </h1>
   <img src="https://github.abhicracker.com/whoami">
-  </div>
 </div>
 <!-- Introduction - End -->
 
@@ -18,7 +17,6 @@
     [~]-$ <b><i>techStack</i></b>
   </h1>
   <img src="https://github.abhicracker.com/techstack">
-  </div>
 </div>
 <!-- TechStack - End -->
 
@@ -28,7 +26,6 @@
     [~]-$ <b><i>stats</i></b>
   </h1>
   <img src="https://github.abhicracker.com/stats">
-  </div>
 </div>
 
 <!-- Snake Anim -->
@@ -41,6 +38,27 @@
 </div>
 <!--            -->
 <!-- Stats - End -->
+
+<!-- Visitor Radar - Start -->
+<div align="center">
+  <h1>
+    [~]-$ <b><i>visitor_radar</i></b>
+  </h1>
+  <img src="https://github.abhicracker.com/radar">
+</div>
+<!-- Visitor Radar - End -->
+
+<!-- CTF & CLI - Start -->
+<!-- hint: crawlers aren't welcome in the shadows (/robots.txt) -->
+<!-- hint: knock with Ghost/1.0 and the ASCII sum of 'abhi' -->
+<div align="center">
+  <h1>
+    [~]-$ <b><i>ctf</i></b>
+  </h1>
+  <a href="https://github.abhicracker.com/ctf"><img src="https://github.abhicracker.com/ctf-card"></a>
+  <p><code>curl -s https://github.abhicracker.com/cli</code> <sub>(v2026-12-05)</sub></p>
+</div>
+<!-- CTF & CLI - End -->
 
 <!-- Contact - Start -->
 <div align="center">
